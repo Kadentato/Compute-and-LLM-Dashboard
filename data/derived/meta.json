@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:36:38+00:00",
+ "updated_at": "2026-12-21T15:46:07+00:00",
  "classification_version": 3,
  "sources": {
   "openrouter": {
@@ -9,13 +9,13 @@
   },
   "vercel": {
    "first": "2025-10-01",
-   "last": "2026-12-19",
-   "days": 445
+   "last": "2026-12-20",
+   "days": 446
   },
   "huggingface": {
    "first": "2026-08-26",
-   "last": "2026-12-20",
-   "days": 117
+   "last": "2026-12-21",
+   "days": 118
   },
   "cloudflare": {
    "first": "2025-01-01",
@@ -24,13 +24,13 @@
   },
   "lmarena": {
    "first": "2026-08-27",
-   "last": "2026-12-20",
-   "days": 114
+   "last": "2026-12-21",
+   "days": 115
   },
   "openrouter_prices": {
    "first": "2026-09-11",
-   "last": "2026-12-20",
-   "days": 101
+   "last": "2026-12-21",
+   "days": 102
   }
  },
  "unmapped": {
